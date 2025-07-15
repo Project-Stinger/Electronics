@@ -1,0 +1,1494 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "33b95a2b-ca29-460b-a614-2f8c95471ec2")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 154.94 127) (xy 190.5 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "027ffdea-9dda-4c09-97ce-43c57aab2f10")
+	)
+	(wire
+		(pts
+			(xy 88.9 88.9) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e28b12-bb77-4f5c-bfe4-46b8ca99c860")
+	)
+	(wire
+		(pts
+			(xy 154.94 101.6) (xy 190.5 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5e7840-b5a2-4d9c-bc6f-6489e51b2f66")
+	)
+	(bus
+		(pts
+			(xy 160.02 114.3) (xy 160.02 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15188b97-a38c-449d-8f14-a4160ef86f53")
+	)
+	(wire
+		(pts
+			(xy 88.9 116.84) (xy 124.46 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b2c558-bbec-4f2a-95bd-e70667706ee2")
+	)
+	(bus
+		(pts
+			(xy 154.94 63.5) (xy 190.5 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aeaaffb-ecc5-4f3a-b881-701e477e7b97")
+	)
+	(wire
+		(pts
+			(xy 44.45 91.44) (xy 44.45 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25aa59b4-cf58-419c-b078-d384ecfa1b69")
+	)
+	(bus
+		(pts
+			(xy 154.94 88.9) (xy 190.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26530a81-b380-42d7-b6c6-2e6078edf3af")
+	)
+	(wire
+		(pts
+			(xy 154.94 104.14) (xy 190.5 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c0a560c-98e5-40fe-8ce7-84aff9fdaf85")
+	)
+	(wire
+		(pts
+			(xy 154.94 109.22) (xy 190.5 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "360de0d3-53aa-4dde-aced-7e18d8396f77")
+	)
+	(bus
+		(pts
+			(xy 160.02 116.84) (xy 190.5 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361685f6-cee9-470a-b465-2263c0cb5922")
+	)
+	(wire
+		(pts
+			(xy 44.45 160.02) (xy 223.52 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42fc7081-24cc-4777-9a68-648c7962e310")
+	)
+	(wire
+		(pts
+			(xy 88.9 106.68) (xy 124.46 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43105ca9-714b-4b3d-835f-99b39d461e90")
+	)
+	(wire
+		(pts
+			(xy 88.9 119.38) (xy 124.46 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48172517-9b71-4506-a0b7-24be9c89f116")
+	)
+	(wire
+		(pts
+			(xy 63.5 91.44) (xy 44.45 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48a8ad05-cf7d-4878-87a3-98786dc21f08")
+	)
+	(wire
+		(pts
+			(xy 218.44 118.11) (xy 223.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56eb69ab-c712-4d1e-82bf-f52ea95eefdf")
+	)
+	(wire
+		(pts
+			(xy 88.9 96.52) (xy 124.46 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8768df-a283-4120-a096-ce1f9478eaf0")
+	)
+	(wire
+		(pts
+			(xy 223.52 160.02) (xy 223.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9cf9fe-1026-44c4-8899-68df96942073")
+	)
+	(bus
+		(pts
+			(xy 154.94 114.3) (xy 160.02 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75598d20-585b-49e4-83cb-12a22f628af8")
+	)
+	(bus
+		(pts
+			(xy 154.94 76.2) (xy 190.5 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bf20f23-cca6-4a31-8624-d590de547589")
+	)
+	(wire
+		(pts
+			(xy 154.94 91.44) (xy 190.5 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ca7d475-8ae9-4635-a763-61690c066ab5")
+	)
+	(wire
+		(pts
+			(xy 88.9 127) (xy 124.46 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fec3607-0fac-447d-baa8-17c594d3e2f3")
+	)
+	(bus
+		(pts
+			(xy 88.9 114.3) (xy 124.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91f26336-6a62-4493-9a59-172c2568ef44")
+	)
+	(bus
+		(pts
+			(xy 88.9 78.74) (xy 124.46 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f87376-621e-456a-8fa6-af48a002db3d")
+	)
+	(wire
+		(pts
+			(xy 154.94 106.68) (xy 190.5 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8a284c7-2402-40bb-aec2-9ab79fd8a625")
+	)
+	(wire
+		(pts
+			(xy 88.9 139.7) (xy 124.46 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5d84d39-0770-4264-a6bc-3f564c77f6b2")
+	)
+	(wire
+		(pts
+			(xy 88.9 93.98) (xy 124.46 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca596797-b849-4dca-9192-feba370c1560")
+	)
+	(bus
+		(pts
+			(xy 88.9 76.2) (xy 124.46 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e115e976-ebf3-4c12-9270-060075aff5da")
+	)
+	(wire
+		(pts
+			(xy 88.9 91.44) (xy 124.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4643056-c7f4-4753-97fa-ec5436aed250")
+	)
+	(wire
+		(pts
+			(xy 154.94 66.04) (xy 190.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7179625-63b9-45e5-a789-15e787e7d947")
+	)
+	(bus
+		(pts
+			(xy 88.9 63.5) (xy 124.46 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f192fd50-6e4f-41b8-87d0-e2ce5e048668")
+	)
+	(label "QSPI{SS SD[3..0] SCLK}"
+		(at 161.29 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "471f066d-5437-4a76-a1da-e551160049f4")
+	)
+	(label "U0{TX RX}"
+		(at 99.06 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72d1bfde-d7a6-414a-9967-aef62e236c44")
+	)
+	(label "SPI0{MISO MOSI SS SCK}"
+		(at 161.29 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8803102e-b3e7-4137-9473-c9e47b126625")
+	)
+	(label "USB{D+ D-}"
+		(at 99.06 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8915c25c-56c9-466a-a834-581eba385eb8")
+	)
+	(label "Motor{[1..4]}"
+		(at 165.1 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8c15e0a-826c-46ce-b9fd-3640cde02d86")
+	)
+	(label "{SWDIO SWCLK}"
+		(at 99.06 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d98b4c3a-529f-4055-94e3-c4753c288ead")
+	)
+	(label "I2C1{SDA SCL}"
+		(at 165.1 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2a05351-8c4d-44a7-9a4f-cd082a6aa3d0")
+	)
+	(label "SPI1{MOSI SS SCK}"
+		(at 99.06 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f48cf30b-9ea1-403a-8e0d-c6caa880535b")
+	)
+	(sheet
+		(at 190.5 125.73)
+		(size 16.51 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0c061ebb-ed48-4b09-9ca8-a486687e362e")
+		(property "Sheetname" "LED"
+			(at 190.5 125.0184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led.kicad_sch"
+			(at 190.5 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED" input
+			(at 190.5 127 180)
+			(uuid "fff277d1-c8a9-4e45-a8e9-0c50943c616f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 104.14)
+		(size 17.78 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "188ec667-b02a-4a06-b6d8-5f6a5bc6f3fa")
+		(property "Sheetname" "Trigger"
+			(at 71.12 103.4284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "trigger.kicad_sch"
+			(at 71.12 108.5346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Trigger" output
+			(at 88.9 106.68 0)
+			(uuid "e6b94890-ec83-4d8f-8f0f-e42ebc9e5228")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 113.03)
+		(size 17.78 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1b61f2ef-aaf0-4f94-988f-1533b26ac68c")
+		(property "Sheetname" "Display"
+			(at 71.12 112.3184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 71.12 121.2346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI1" bidirectional
+			(at 88.9 114.3 0)
+			(uuid "c18fa8f7-5c5f-4a5a-9291-a4f63f1e7af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Reset" input
+			(at 88.9 116.84 0)
+			(uuid "6ca59840-4b9a-4f46-b767-9ec1fbb22e4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DC" input
+			(at 88.9 119.38 0)
+			(uuid "d8da3b23-3ac4-43af-a160-0e773999d88c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 74.93)
+		(size 17.78 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3c150972-37e2-49a0-a860-55a93c5169ad")
+		(property "Sheetname" "Solder Pads"
+			(at 71.12 74.2184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "solder_pads.kicad_sch"
+			(at 71.12 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SWD" bidirectional
+			(at 88.9 76.2 0)
+			(uuid "4ee9d1fc-909e-48e8-8e3b-71f56799968d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART0" bidirectional
+			(at 88.9 78.74 0)
+			(uuid "b44a7b9c-934d-4bcf-97ef-d6ed8868cf2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 73.66)
+		(size 16.51 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3f40a30e-1ab8-4c8d-901f-2f7c14cc8128")
+		(property "Sheetname" "TOF"
+			(at 190.5 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tof.kicad_sch"
+			(at 190.5 79.3246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C1" bidirectional
+			(at 190.5 76.2 180)
+			(uuid "1b5b5013-dc9d-41aa-8208-a102ba381988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 57.15)
+		(size 30.48 88.9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "485d260d-ef9c-4c5c-ac8c-a32ad736563f")
+		(property "Sheetname" "RP2040"
+			(at 124.46 56.4384 0)
+			(show_name yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rp2040.kicad_sch"
+			(at 124.46 146.6346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "QSPI" bidirectional
+			(at 154.94 63.5 0)
+			(uuid "de6be6ef-f7ba-404e-b145-bfa86494c4fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB" bidirectional
+			(at 124.46 63.5 180)
+			(uuid "702bc8e8-3a13-4ac2-a3c5-78b5dff6fda3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWD" bidirectional
+			(at 124.46 76.2 180)
+			(uuid "f5fba4d1-0e79-4fd3-8907-116c0f2d3280")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Bootsel" input
+			(at 154.94 66.04 0)
+			(uuid "3453ee3f-89d4-475b-a28c-0acf2af3d9ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1" bidirectional
+			(at 154.94 76.2 0)
+			(uuid "b1c14291-258f-4144-bcad-b27107462c76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART0" bidirectional
+			(at 124.46 78.74 180)
+			(uuid "0bc2e099-d533-46e4-9997-e4aa780126e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Joystick" input
+			(at 124.46 91.44 180)
+			(uuid "3eac5931-a4fa-4f8e-9a60-e86b83109106")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Trigger" input
+			(at 124.46 106.68 180)
+			(uuid "cb128ece-2e0e-4c65-bc73-de0a6f9a30a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1" bidirectional
+			(at 124.46 114.3 180)
+			(uuid "7e988c72-88e8-49c9-a87a-f1b9e37701b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED" output
+			(at 154.94 127 0)
+			(uuid "ad5d0fc2-29ca-41c6-9a82-80e39206890d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Display RST" output
+			(at 124.46 116.84 180)
+			(uuid "55514d16-89d0-47ed-85fb-eb88f1b3a46a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Gyro Int" input
+			(at 154.94 91.44 0)
+			(uuid "654c0de2-093e-4a6c-8a55-d9dc406779b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Speaker" output
+			(at 124.46 127 180)
+			(uuid "7677a583-584e-4467-9c84-50ce3c171c72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Standby" output
+			(at 124.46 139.7 180)
+			(uuid "66a8ae2d-0d86-4edc-826e-641e28d09627")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0" bidirectional
+			(at 154.94 88.9 0)
+			(uuid "d3b44e69-32f4-48d0-b1e2-ff0806e1cd71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Display DC" output
+			(at 124.46 119.38 180)
+			(uuid "e704fc21-fca2-431f-9ec6-d368b538cf18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Sol_Current" input
+			(at 154.94 109.22 0)
+			(uuid "fbea0d2f-adc1-4166-acfd-78a272b7ff80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Sol_nSleep" output
+			(at 154.94 106.68 0)
+			(uuid "be12454c-9630-4980-a256-66ca608a170a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Sol_PHIN2" output
+			(at 154.94 104.14 0)
+			(uuid "d4313d42-ae67-4f1e-a8bd-7576ef9c80ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Sol_ENIN1" output
+			(at 154.94 101.6 0)
+			(uuid "b7869037-e40e-4d26-a98c-71eb78c2f849")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Analog_Select" output
+			(at 124.46 96.52 180)
+			(uuid "0d1e37a6-ac4c-432a-8425-64ccd914deb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Motors" bidirectional
+			(at 154.94 114.3 0)
+			(uuid "f83919c2-8ae7-4db4-9adb-fad9dce5d99d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ADC" input
+			(at 124.46 88.9 180)
+			(uuid "167db888-b34a-4494-8f92-f2683e6220ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_ADC" input
+			(at 124.46 93.98 180)
+			(uuid "eef6210c-88e2-4d03-8492-bf7581a6b4cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 100.33)
+		(size 16.51 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "56d8b728-de20-43fd-9a6d-1cbe908d4a87")
+		(property "Sheetname" "Solenoid"
+			(at 190.5 99.6184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "solenoid.kicad_sch"
+			(at 190.5 111.0746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Current" output
+			(at 190.5 109.22 180)
+			(uuid "6306d689-cd4d-469f-91a4-afcce656ab43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PH{slash}IN2" input
+			(at 190.5 104.14 180)
+			(uuid "423b59a9-eba6-44b4-8320-61f3445983b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN{slash}IN1" input
+			(at 190.5 101.6 180)
+			(uuid "a0c16653-90ae-4ba7-981f-3245a655c9ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nSleep" input
+			(at 190.5 106.68 180)
+			(uuid "79f4a87c-40bd-43aa-88c8-abaca149b8de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 115.57)
+		(size 27.94 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5b467d98-b6a7-442a-b2d6-17e5a6623bf0")
+		(property "Sheetname" "ESCs"
+			(at 190.5 114.8584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "escs.kicad_sch"
+			(at 190.5 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CURR_ESC" bidirectional
+			(at 218.44 118.11 0)
+			(uuid "5c57dddc-8ad3-4ed4-9467-a3fc8cae8f6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Motors" bidirectional
+			(at 190.5 116.84 180)
+			(uuid "7a9d55aa-60c9-4f6c-bf4c-fcfa23aefc46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 87.63)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5f61275f-38f6-4f2c-b07b-d84eaf47d533")
+		(property "Sheetname" "Analog"
+			(at 63.5 86.9184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog.kicad_sch"
+			(at 63.5 98.3746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Joystick" output
+			(at 88.9 91.44 0)
+			(uuid "d5b8073a-e9c1-422f-b597-dcb883ddca2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CURR_ESC" input
+			(at 63.5 91.44 180)
+			(uuid "d3aebc09-47bf-4f54-8fe4-f00f7254e2fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Analog_Select" input
+			(at 88.9 96.52 0)
+			(uuid "7b987ecf-7180-4983-a867-e0a3656f619d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_ADC" output
+			(at 88.9 93.98 0)
+			(uuid "b84ed65d-7852-4474-90e3-43fc38c33ff2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ADC" output
+			(at 88.9 88.9 0)
+			(uuid "9e0616c1-ec31-4dd0-9f81-200e50a826be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 87.63)
+		(size 16.51 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6bec52de-b675-46d7-8193-dc22c4fe7411")
+		(property "Sheetname" "Gyro"
+			(at 190.5 86.9184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gyro.kicad_sch"
+			(at 190.5 94.5646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Gyro Int" output
+			(at 190.5 91.44 180)
+			(uuid "66f952d9-b536-4a65-bd77-32954472dfa7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI0" bidirectional
+			(at 190.5 88.9 180)
+			(uuid "5942b57a-05eb-4c92-ab8a-746155e43e3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 60.96)
+		(size 16.51 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8776de0e-0034-446a-ab60-6a4c096da6e1")
+		(property "Sheetname" "Flash"
+			(at 190.5 60.2484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "flash.kicad_sch"
+			(at 190.5 67.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Bootsel" output
+			(at 190.5 66.04 180)
+			(uuid "56d54be8-ad86-4e30-b519-e8203409357e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "QSPI" bidirectional
+			(at 190.5 63.5 180)
+			(uuid "2521cb54-4d2d-4467-939b-64b4886c1a00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 125.73)
+		(size 17.78 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8d78ee46-cfd4-4767-aeb1-db6a1629dfc6")
+		(property "Sheetname" "Speaker"
+			(at 71.12 125.0184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "speaker.kicad_sch"
+			(at 71.12 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Speaker" input
+			(at 88.9 127 0)
+			(uuid "91442e84-64b4-4cc6-8610-83c3d2d861f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 58.42)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b0e5c047-9cf0-4fa8-b997-1b0ace728d91")
+		(property "Sheetname" "USB"
+			(at 71.12 57.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 71.12 69.1646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB" bidirectional
+			(at 88.9 63.5 0)
+			(uuid "4fb84728-59a1-497e-b1d7-03ef23a8be51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 137.16)
+		(size 17.78 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c8027e56-d8f8-4f5d-81d4-130f0b97fee3")
+		(property "Sheetname" "Power"
+			(at 71.12 136.4484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 71.12 142.8246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Standby" bidirectional
+			(at 88.9 139.7 0)
+			(uuid "294525af-f7e0-4434-ace1-bc70c9ece2f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

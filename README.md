@@ -1,4 +1,4 @@
-# Stinger Electronics Hardware
+# Stinger Electronics
 
 This repository contains the electronics for the Stinger foam dart blaster. The main parts are:
 

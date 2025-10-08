@@ -1218,6 +1218,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 135.89 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e528b3a9-8a5e-44b5-8020-9f2aa79c8d31")
 		)
@@ -1280,6 +1289,15 @@
 			)
 		)
 		(property "Description" "Small, low power inertial measurement unit, LGA-14"
+			(at 106.68 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2836813"
 			(at 106.68 68.58 0)
 			(effects
 				(font
@@ -1452,6 +1470,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 148.59 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 148.59 64.77 0)
 			(effects
 				(font

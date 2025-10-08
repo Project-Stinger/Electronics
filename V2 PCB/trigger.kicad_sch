@@ -567,12 +567,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "components:Button_Trigger"
+		(symbol "components:trigger_pads"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "BN"
-				(at -3.81 2.286 0)
+			(property "Reference" "U"
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -587,7 +587,7 @@
 					)
 				)
 			)
-			(property "Footprint" "components:button trigger"
+			(property "Footprint" "components:trigger_pads"
 				(at 0 0 0)
 				(effects
 					(font
@@ -614,46 +614,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "Button_Trigger_0_1"
+			(symbol "trigger_pads_0_1"
 				(rectangle
-					(start -5.08 1.27)
-					(end 5.08 -6.35)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 5.08 -1.27)
-					)
+					(start 0 2.54)
+					(end 17.78 -2.54)
 					(stroke
 						(width 0)
 						(type default)
@@ -663,11 +627,19 @@
 					)
 				)
 			)
-			(symbol "Button_Trigger_1_1"
-				(pin passive line
-					(at -7.62 -1.27 0)
+			(symbol "trigger_pads_1_1"
+				(text "Trigger "
+					(at 12.954 0.254 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 1.27 0)
 					(length 2.54)
-					(name ""
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -682,47 +654,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -8.89 90)
+				(pin input line
+					(at -2.54 -1.27 0)
 					(length 2.54)
-					(name "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -8.89 90)
-					(length 2.54)
-					(hide yes)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -1.27 180)
-					(length 2.54)
-					(name ""
+					(name "Trigger"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1049,16 +984,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 59.69) (xy 36.83 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d86c541-7b3a-4a83-8b9a-23dfaae76ad9")
-	)
-	(wire
-		(pts
 			(xy 134.62 54.61) (xy 140.97 54.61)
 		)
 		(stroke
@@ -1076,6 +1001,16 @@
 			(type default)
 		)
 		(uuid "91af502c-9552-4195-aefb-7bf324c9cd95")
+	)
+	(wire
+		(pts
+			(xy 44.45 60.96) (xy 44.45 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99af980a-b0fd-466b-8589-5f1cb3b47334")
 	)
 	(wire
 		(pts
@@ -1136,6 +1071,16 @@
 			(type default)
 		)
 		(uuid "d87a1b2e-8a8e-4ff7-89d8-177608afb0f3")
+	)
+	(wire
+		(pts
+			(xy 44.45 52.07) (xy 44.45 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd720122-90f2-45b2-a66d-044ff2ea218b")
 	)
 	(wire
 		(pts
@@ -1225,6 +1170,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 99.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25530"
 			(at 99.06 88.9 0)
 			(effects
 				(font
@@ -1367,6 +1321,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25530"
+			(at 115.57 36.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c4574bf8-f6ae-4951-8bd0-6f00d92032cc")
 		)
@@ -1429,6 +1392,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 68.58 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 68.58 48.26 0)
 			(effects
 				(font
@@ -1565,6 +1537,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 99.06 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 99.06 73.66 0)
 			(effects
 				(font
@@ -1773,6 +1754,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25905"
+			(at 82.55 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "334a746b-0918-4b66-ac30-00804396480e")
 		)
@@ -1783,81 +1773,6 @@
 			(project ""
 				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/188ec667-b02a-4a06-b6d8-5f6a5bc6f3fa"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "components:Button_Trigger")
-		(at 45.72 59.69 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "85e39f6c-a2c3-4fc9-9c6b-9c541de11a8e")
-		(property "Reference" "BN2"
-			(at 36.068 53.34 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 48.26 60.96 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "components:button trigger"
-			(at 45.72 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0339c8f9-b7eb-4fbb-ac8a-16b0083c6000")
-		)
-		(pin "4"
-			(uuid "4bf56d5a-138d-4a32-a0ce-a873a464cda9")
-		)
-		(pin "3"
-			(uuid "f868267f-e993-48aa-ae46-eea1f2d43a42")
-		)
-		(pin "2"
-			(uuid "d6191f48-dafd-4c2c-86e9-1d6965f772d7")
-		)
-		(instances
-			(project ""
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/188ec667-b02a-4a06-b6d8-5f6a5bc6f3fa"
-					(reference "BN2")
 					(unit 1)
 				)
 			)
@@ -1910,6 +1825,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 86.36 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 86.36 55.88 0)
 			(effects
 				(font
@@ -1979,6 +1903,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 100.33 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C36871"
+			(at 100.33 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2200,73 +2133,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 31.75 59.69 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d9232d10-0694-433b-b0b4-d0d6450b8333")
-		(property "Reference" "#PWR095"
-			(at 25.4 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 59.6899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.75 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7f1c1512-2f96-4c85-aece-b1dde3e69a07")
-		)
-		(instances
-			(project ""
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/188ec667-b02a-4a06-b6d8-5f6a5bc6f3fa"
-					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint_Probe")
 		(at 140.97 63.5 0)
 		(unit 1)
@@ -2412,6 +2278,74 @@
 		)
 	)
 	(symbol
+		(lib_id "components:trigger_pads")
+		(at 41.91 59.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8edc5e2-3ccf-4d86-aaa1-70578376eb64")
+		(property "Reference" "U12"
+			(at 33.02 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 33.02 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "components:trigger_pads"
+			(at 41.91 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 41.91 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ca5d376-8f65-4749-82c3-6bda36089e45")
+		)
+		(pin "2"
+			(uuid "757aec58-fd9f-440c-a89e-b302a2f02256")
+		)
+		(instances
+			(project ""
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/188ec667-b02a-4a06-b6d8-5f6a5bc6f3fa"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 99.06 81.28 0)
 		(unit 1)
@@ -2458,6 +2392,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 99.06 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25530"
 			(at 99.06 81.28 0)
 			(effects
 				(font

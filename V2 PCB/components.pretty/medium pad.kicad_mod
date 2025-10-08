@@ -67,8 +67,8 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at 0 0.25 90)
-		(size 3.5 2)
+		(at 0 1.5 90)
+		(size 5 3)
 		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(uuid "a4b8bb78-f16e-489e-994a-162c8b07544c")

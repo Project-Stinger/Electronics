@@ -3879,6 +3879,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 181.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5876b869-2497-406c-8186-9725e606b6c4")
 		)
@@ -3940,6 +3949,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 121.92 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 121.92 45.72 0)
 			(effects
 				(font
@@ -4017,6 +4035,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 151.13 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5876b869-2497-406c-8186-9725e606b6c5")
 		)
@@ -4086,6 +4113,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1581"
+			(at 73.66 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "19572086-5f0c-4223-a510-57f215aabff1")
 		)
@@ -4147,6 +4183,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 201.93 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 201.93 45.72 0)
 			(effects
 				(font
@@ -4353,6 +4398,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C2909343"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ccf44727-cdeb-4e9d-be17-280ec578286a")
 		)
@@ -4486,6 +4540,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C454611"
+			(at 87.63 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "bbf9a270-0df2-4b8e-bf48-54314a36ead6")
 		)
@@ -4561,6 +4624,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 212.09 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5876b869-2497-406c-8186-9725e606b6c7")
 		)
@@ -4623,6 +4695,15 @@
 			)
 		)
 		(property "Description" "A microcontroller by Raspberry Pi"
+			(at 137.16 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2040"
 			(at 137.16 99.06 0)
 			(effects
 				(font
@@ -4865,6 +4946,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 171.45 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5876b869-2497-406c-8186-9725e606b6c8")
 		)
@@ -4926,6 +5016,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 110.49 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 110.49 45.72 0)
 			(effects
 				(font
@@ -5125,6 +5224,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 104.14 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2909343"
+			(at 104.14 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5333,6 +5441,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 161.29 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5876b869-2497-406c-8186-9725e606b6c9")
 		)
@@ -5394,6 +5511,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 191.77 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 191.77 45.72 0)
 			(effects
 				(font

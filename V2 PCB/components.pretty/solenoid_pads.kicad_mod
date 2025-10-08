@@ -1,0 +1,1595 @@
+(footprint "solenoid_pads"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "313f3ead-6b30-4a33-ada9-9844ea83f235")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "solenoid_pads"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ee21b9d-14af-4bf2-a978-a3d707716121")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "815b0735-4029-4684-b9b5-f3152bf9d1b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38054615-41ee-42b8-93bb-e6e42d5eefe1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" smd custom
+		(at 15.494 29.972)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_line
+				(start 0.5 0.5)
+				(end -0.5 0.5)
+				(width 2)
+			)
+			(gr_line
+				(start 0 0)
+				(end 0.006 -2.972)
+				(width 2)
+			)
+			(gr_line
+				(start 1.304962 -0.643999)
+				(end 1.304962 -3.472)
+				(width 1)
+			)
+			(gr_line
+				(start -1.094 -3.472)
+				(end 1.249481 -3.472)
+				(width 1)
+			)
+			(gr_line
+				(start -1.194 1.927999)
+				(end -1.194 -3.472)
+				(width 1)
+			)
+			(gr_arc
+				(start 1.304962 -0.5)
+				(mid 0.548124 1.221041)
+				(end -1.194 1.927999)
+				(width 1)
+			)
+		)
+		(uuid "475fec36-7fd6-4528-8fed-e7de922ae14e")
+		(padstack
+			(mode custom)
+			(layer "In1.Cu"
+				(shape circle)
+				(size 0.4 0.4)
+				(zone_connect -1)
+			)
+			(layer "In2.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In3.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In4.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In5.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In6.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In7.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In8.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In9.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In10.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In11.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In12.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In13.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In14.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In15.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In16.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In17.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In18.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In19.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In20.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In21.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In22.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In23.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In24.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In25.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In26.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In27.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In28.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In29.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In30.Cu"
+				(shape roundrect)
+				(size 2.54 1.27)
+				(roundrect_rratio 0.15)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "B.Cu"
+				(shape oval)
+				(size 0.3 0.3)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+		)
+	)
+	(pad "2" smd custom
+		(at 11.8 30)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_line
+				(start -0.5 0.5)
+				(end 0.5 0.5)
+				(width 2)
+			)
+			(gr_line
+				(start 0 0)
+				(end -0.006 -2.972)
+				(width 2)
+			)
+			(gr_line
+				(start -1.304962 -0.643999)
+				(end -1.304962 -3.472)
+				(width 1)
+			)
+			(gr_line
+				(start 1.094 -3.472)
+				(end -1.249481 -3.472)
+				(width 1)
+			)
+			(gr_line
+				(start 1.194 1.927999)
+				(end 1.194 -3.472)
+				(width 1)
+			)
+			(gr_arc
+				(start 1.194 1.927999)
+				(mid -0.548124 1.221041)
+				(end -1.304962 -0.5)
+				(width 1)
+			)
+		)
+		(uuid "af929caf-6182-46d0-ac69-e0988084b143")
+		(padstack
+			(mode custom)
+			(layer "In1.Cu"
+				(shape circle)
+				(size 0.4 0.4)
+				(zone_connect -1)
+			)
+			(layer "In2.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In3.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In4.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In5.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In6.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In7.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In8.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In9.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In10.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In11.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In12.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In13.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In14.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In15.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In16.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In17.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In18.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In19.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In20.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In21.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In22.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In23.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In24.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In25.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In26.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In27.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In28.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In29.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "In30.Cu"
+				(shape custom)
+				(size 1 1)
+				(options
+					(anchor rect)
+				)
+				(primitives
+					(gr_line
+						(start -0.5 0.5)
+						(end 0.5 0.5)
+						(width 2)
+					)
+					(gr_line
+						(start 0 0)
+						(end -0.006 -2.972)
+						(width 2)
+					)
+					(gr_line
+						(start -1.304962 -0.643999)
+						(end -1.304962 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.094 -3.472)
+						(end -1.249481 -3.472)
+						(width 1)
+					)
+					(gr_line
+						(start 1.194 1.927999)
+						(end 1.194 -3.472)
+						(width 1)
+					)
+					(gr_arc
+						(start 1.194 1.927999)
+						(mid -0.548124 1.221041)
+						(end -1.304962 -0.5)
+						(width 1)
+					)
+				)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+			(layer "B.Cu"
+				(shape oval)
+				(size 0.3 0.3)
+				(thermal_bridge_angle 45)
+				(zone_connect -1)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

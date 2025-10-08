@@ -1419,6 +1419,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 148.59 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "cdecd77b-d610-499d-bdb5-825d7f7f989c")
 		)
@@ -1481,6 +1490,15 @@
 			)
 		)
 		(property "Description" "32Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"
+			(at 109.22 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2843335"
 			(at 109.22 57.15 0)
 			(effects
 				(font
@@ -1711,6 +1729,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 137.16 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "cdecd77b-d610-499d-bdb5-825d7f7f989d")
 		)
@@ -1840,6 +1867,15 @@
 		)
 		(property "Description" ""
 			(at 44.45 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 43.18 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1981,6 +2017,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 41.91 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 41.91 90.17 0)
 			(effects
 				(font

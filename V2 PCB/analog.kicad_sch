@@ -394,245 +394,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic_MountingPin:Conn_01x04_MountingPin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04_MountingPin"
-				(at 1.27 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x04_MountingPin_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -7.112) (xy 1.016 -7.112)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "Mounting"
-					(at 0 -6.731 0)
-					(effects
-						(font
-							(size 0.381 0.381)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 3.048)
-					(name "MountPin"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1319,6 +1080,150 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "components:joystick_pads"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "components:joystick_pads"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "joystick_pads_0_1"
+				(rectangle
+					(start 0 5.08)
+					(end 15.24 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "joystick_pads_1_1"
+				(text "joystick"
+					(at 9.652 0.254 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 3.81 0)
+					(length 2.54)
+					(name "3.3v"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 1.27 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -1.27 0)
+					(length 2.54)
+					(name "X"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -3.81 0)
+					(length 2.54)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power)
 			(pin_numbers
@@ -1909,6 +1814,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 107.95) (xy 102.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3aba2d-727c-4349-9bb8-14bbf08aedb9")
+	)
+	(wire
+		(pts
 			(xy 138.43 58.42) (xy 134.62 58.42)
 		)
 		(stroke
@@ -1916,6 +1831,16 @@
 			(type default)
 		)
 		(uuid "529a3b38-e35d-46a1-b533-049eb85ed569")
+	)
+	(wire
+		(pts
+			(xy 72.39 105.41) (xy 102.87 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "530e57c4-fa4d-4a26-aafa-0eb59008f613")
 	)
 	(wire
 		(pts
@@ -1929,16 +1854,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 110.49) (xy 102.87 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63374e4e-31a7-48d6-98c0-5d95eae6afb8")
-	)
-	(wire
-		(pts
 			(xy 151.13 104.14) (xy 186.69 104.14)
 		)
 		(stroke
@@ -1949,13 +1864,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 113.03) (xy 80.01 113.03)
+			(xy 72.39 113.03) (xy 80.01 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b4ff0e4-87fd-4462-b689-0cdc7257bb1d")
+		(uuid "662fc9f0-a632-401b-ae1a-196afd911ee4")
 	)
 	(wire
 		(pts
@@ -1969,16 +1884,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 105.41) (xy 102.87 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75cb98ee-62e5-427b-abf0-01c88b401810")
-	)
-	(wire
-		(pts
 			(xy 132.08 106.68) (xy 132.08 110.49)
 		)
 		(stroke
@@ -1986,16 +1891,6 @@
 			(type default)
 		)
 		(uuid "794ca17d-bf59-483b-8ae8-651a243cc8f8")
-	)
-	(wire
-		(pts
-			(xy 74.93 107.95) (xy 88.9 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c91f8d7-ddb8-4157-831b-f12fb6407e88")
 	)
 	(wire
 		(pts
@@ -2049,7 +1944,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 110.49) (xy 102.87 132.08)
+			(xy 102.87 107.95) (xy 102.87 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2109,6 +2004,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 115.57) (xy 74.93 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1fa9b3-15c0-403a-bd94-cb51e602dde8")
+	)
+	(wire
+		(pts
 			(xy 151.13 110.49) (xy 151.13 104.14)
 		)
 		(stroke
@@ -2119,6 +2024,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 110.49) (xy 72.39 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1f744b3-2101-48b1-87b6-b92d71fbb926")
+	)
+	(wire
+		(pts
 			(xy 153.67 30.48) (xy 177.8 30.48)
 		)
 		(stroke
@@ -2126,16 +2041,6 @@
 			(type default)
 		)
 		(uuid "d59a5160-0330-4ff5-9c52-2e2ac90d2195")
-	)
-	(wire
-		(pts
-			(xy 88.9 107.95) (xy 88.9 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9c3be9d-cf1b-4588-85f4-a6986e32e16c")
 	)
 	(wire
 		(pts
@@ -2399,6 +2304,15 @@
 			)
 		)
 		(property "Sim.Pins" "1=out1 2=in1- 3=in1+ 4=vcc 5=in2+ 6=in2- 7=out2 8=out3 9=in3- 10=in3+ 11=vee 12=in4+ 13=in4- 14=out4"
+			(at 146.05 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7942"
 			(at 146.05 55.88 0)
 			(effects
 				(font
@@ -2709,6 +2623,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 113.03 27.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b9834f68-23e4-4b7b-91a3-00033001e5ba")
 		)
@@ -2910,6 +2833,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 121.92 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "99386d0d-dcc1-4dbd-9679-2a6fba4f60da")
 		)
@@ -3014,6 +2946,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C7942"
+			(at 143.51 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ad2436a1-9acb-4c20-af5a-20e12e10e7af")
 		)
@@ -3066,6 +3007,80 @@
 		)
 	)
 	(symbol
+		(lib_id "components:joystick_pads")
+		(at 69.85 109.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21bfd55c-3433-42a3-ba31-5533898fb818")
+		(property "Reference" "U14"
+			(at 62.23 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 62.23 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "components:joystick_pads"
+			(at 69.85 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d60de106-54bb-404f-a643-e00b603cc348")
+		)
+		(pin "2"
+			(uuid "ad829744-809c-48aa-8775-cefd4d3e594e")
+		)
+		(pin "4"
+			(uuid "e070f042-3dc4-4931-a301-35280baa334a")
+		)
+		(pin "3"
+			(uuid "39e3cdbd-40d9-4a69-8244-c7033e243e70")
+		)
+		(instances
+			(project ""
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5f61275f-38f6-4f2c-b07b-d84eaf47d533"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74LVC1G3157")
 		(at 100.33 172.72 0)
 		(unit 2)
@@ -3112,6 +3127,15 @@
 			)
 		)
 		(property "Description" "SPDT Analog Switch, Low-Voltage CMOS"
+			(at 100.33 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2681224"
 			(at 100.33 172.72 0)
 			(effects
 				(font
@@ -3304,6 +3328,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C7942"
+			(at 121.92 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ad2436a1-9acb-4c20-af5a-20e12e10e7b0")
 		)
@@ -3468,6 +3501,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 116.84 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 116.84 135.89 0)
 			(effects
 				(font
@@ -3647,6 +3689,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C7942"
+			(at 146.05 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ad2436a1-9acb-4c20-af5a-20e12e10e7b1")
 		)
@@ -3753,6 +3804,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 110.49 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "0cb4cbf5-a5c0-4826-b854-d0506fe376db")
 		)
@@ -3769,35 +3829,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
-		(at 69.85 110.49 180)
+		(lib_id "power:GND")
+		(at 74.93 115.57 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "940b719f-0e67-4d7a-b9e4-dccd3a428920")
-		(property "Reference" "J7"
-			(at 67.31 107.5943 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_MountingPin"
-			(at 67.31 110.1343 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical"
-			(at 69.85 110.49 0)
+		(uuid "92fa744c-b461-494a-8c93-0fff8258bf98")
+		(property "Reference" "#PWR055"
+			(at 74.93 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3805,8 +3847,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 69.85 110.49 0)
+		(property "Value" "GND"
+			(at 74.93 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3814,8 +3864,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 69.85 110.49 0)
+		(property "Datasheet" ""
+			(at 74.93 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3823,25 +3873,22 @@
 				(hide yes)
 			)
 		)
-		(pin "MP"
-			(uuid "cbc78c8d-e7be-4762-8787-b03bdffa6d00")
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
-			(uuid "583cc6c3-fc5a-4764-8194-3ceb5cadc2a3")
-		)
-		(pin "4"
-			(uuid "65e146f4-c048-4d9f-8c3f-3545cd419d6f")
-		)
-		(pin "3"
-			(uuid "9a1d3450-132c-4d12-ba48-673323106cd1")
-		)
-		(pin "2"
-			(uuid "6f30eca5-e824-4666-9f3e-c9e8fb6e42d0")
+			(uuid "355d9ff3-7d3b-43d9-a120-4967d8136f22")
 		)
 		(instances
 			(project ""
 				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5f61275f-38f6-4f2c-b07b-d84eaf47d533"
-					(reference "J7")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -3966,6 +4013,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 106.68 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "88844c91-37c0-4692-adeb-cc7b6e3398a0")
 		)
@@ -4070,6 +4126,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C7942"
+			(at 143.51 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ad2436a1-9acb-4c20-af5a-20e12e10e7b2")
 		)
@@ -4122,72 +4187,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 88.9 115.57 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6e7e155-85b8-4a93-8cbd-4b028894d9a8")
-		(property "Reference" "#PWR061"
-			(at 88.9 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8086daac-765c-47c5-a51b-f0fbb718348d")
-		)
-		(instances
-			(project ""
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5f61275f-38f6-4f2c-b07b-d84eaf47d533"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 138.43 172.72 0)
 		(unit 1)
@@ -4234,6 +4233,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 138.43 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 138.43 172.72 0)
 			(effects
 				(font
@@ -4312,6 +4320,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 116.84 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "395c6c3f-2b74-4bdb-be68-4e5f1966b1b0")
 		)
@@ -4374,6 +4391,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 110.49 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LSCS" "C25530"
 			(at 110.49 49.53 0)
 			(effects
 				(font
@@ -4452,6 +4478,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 121.92 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "9105c015-0581-4e10-96ca-ec56c68141dc")
 		)
@@ -4462,72 +4497,6 @@
 			(project "Stinger V2.0"
 				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5f61275f-38f6-4f2c-b07b-d84eaf47d533"
 					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 100.33 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c74ffb18-07dc-46ad-a77b-c3ec3e841e85")
-		(property "Reference" "#PWR060"
-			(at 69.85 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b73df7ec-7b68-4cd1-8f6c-68509f62d19c")
-		)
-		(instances
-			(project ""
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5f61275f-38f6-4f2c-b07b-d84eaf47d533"
-					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -4653,6 +4622,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C2681224"
+			(at 198.12 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5b6cbaa8-a89f-485a-a4e0-e7f0dad5a65f")
 		)
@@ -4726,6 +4704,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 106.68 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 106.68 132.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)

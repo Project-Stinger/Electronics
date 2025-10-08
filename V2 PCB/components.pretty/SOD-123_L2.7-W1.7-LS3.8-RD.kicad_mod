@@ -1,0 +1,151 @@
+(footprint "SOD-123_L2.7-W1.7-LS3.8-RD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOD-123_L2.7-W1.7-LS3.8-RD footprint")
+	(tags "SOD-123_L2.7-W1.7-LS3.8-RD footprint C3033976")
+	(property "Reference" "REF**"
+		(at 0 -2.926213 0)
+		(layer "F.SilkS")
+		(uuid "a6e9817d-591e-4e25-9646-feb5868fb963")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOD-123_L2.7-W1.7-LS3.8-RD"
+		(at 0 2.92634 0)
+		(layer "F.Fab")
+		(uuid "936862a0-1236-4eca-8c9f-408aee464d31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5b72b45-0105-4fae-9bed-64e33fa87599")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb89e7e4-ba07-46a4-b3d2-5906210547bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.426213 0.92634)
+		(end 1.426213 0.92634)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82056869-fb32-4313-a5c4-1d168c454185")
+	)
+	(fp_line
+		(start -1.426187 -0.926187)
+		(end 1.426213 -0.926187)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d31d68df-623d-419c-8bc2-0f5b13034e24")
+	)
+	(fp_line
+		(start -0.9714 0.926187)
+		(end -0.9714 -0.926213)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83fafcdf-2a8b-4917-ae8f-a87db6a53c66")
+	)
+	(fp_line
+		(start 1.426213 -0.926187)
+		(end 1.426213 -0.600127)
+		(stroke
+			(width 0.151994)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eae3a857-4b93-495a-a17f-bf134ad3cc39")
+	)
+	(fp_line
+		(start 1.426213 0.600127)
+		(end 1.426213 0.92634)
+		(stroke
+			(width 0.151994)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a9dbf71-9d4a-4b5c-8a8a-d0400ed0e974")
+	)
+	(fp_circle
+		(center -1.899924 0.85014)
+		(end -1.869952 0.85014)
+		(stroke
+			(width 0.059995)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "4cb1c000-2d02-4be4-9243-e0c7750f039f")
+	)
+	(fp_text user "REF**"
+		(at 0 4.92634 0)
+		(layer "F.Fab")
+		(uuid "c6cd1e1b-ad97-4000-ad50-fc430225601c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.655067 0)
+		(size 0.910008 0.840005)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d7e99f51-d8a2-479e-98cc-94c0e3395a34")
+	)
+	(pad "2" smd rect
+		(at 1.655067 0)
+		(size 0.910008 0.840005)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3e5798d7-ecf7-4bde-b892-88a3761068d7")
+	)
+	(embedded_fonts no)
+	(model "/Users/stan/Library/Mobile Documents/com~apple~CloudDocs/wearable_e-ink/JLC2KiCad_lib/footprint/packages3d/SOD-123_L2.7-W1.7-LS3.8-RD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

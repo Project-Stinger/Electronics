@@ -2316,6 +2316,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C393939"
+			(at 50.8 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "B5"
 			(uuid "4a2467be-25af-41b0-a621-2f4629597354")
 		)
@@ -2486,6 +2495,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 90.17 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 90.17 41.91 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2825,6 +2843,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25905"
+			(at 81.28 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "3aadbd3b-1cad-403c-81a8-ca30d759c65d")
 		)
@@ -2954,6 +2981,15 @@
 			)
 		)
 		(property "Description" "Low Capacitance TVS Diode Array, 2 Channels, SOT-23-6"
+			(at 129.54 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5199218"
 			(at 129.54 81.28 0)
 			(effects
 				(font

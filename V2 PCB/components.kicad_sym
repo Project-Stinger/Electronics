@@ -1383,8 +1383,6 @@
 		)
 		(embedded_fonts no)
 	)
-<<<<<<< Updated upstream
-=======
 	(symbol "HC-1_0-8PWT"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1658,7 +1656,6 @@
 		)
 		(embedded_fonts no)
 	)
->>>>>>> Stashed changes
 	(symbol "WSD90P06DN56"
 		(exclude_from_sim no)
 		(in_bom yes)

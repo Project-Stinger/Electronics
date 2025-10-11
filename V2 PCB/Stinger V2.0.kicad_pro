@@ -58,72 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "courtyards_overlap|62115400|51245000|1140b633-94c4-4771-987d-d71657ba02de|45e7689e-868f-4dc6-90be-1f904ad66c17",
-          ""
-        ],
-        [
-          "courtyards_overlap|63715400|51245000|45e7689e-868f-4dc6-90be-1f904ad66c17|83792f2c-d52f-4be9-a603-e957dfa91c2c",
-          ""
-        ],
-        [
-          "courtyards_overlap|64990400|51245000|45a67f55-4bf6-4b74-9ce4-e809dfdee70e|83792f2c-d52f-4be9-a603-e957dfa91c2c",
-          ""
-        ],
-        [
-          "courtyards_overlap|66915000|40825000|26388149-fd09-4efc-abe8-cffc705d9e2e|fba56acb-7f8d-4fe9-b69f-1b255053201e",
-          ""
-        ],
-        [
-          "courtyards_overlap|66945000|40825000|234a4afa-1346-4a56-a7ad-6b99fc808d7a|fba56acb-7f8d-4fe9-b69f-1b255053201e",
-          ""
-        ],
-        [
-          "courtyards_overlap|66985400|54695000|21f61819-05da-4f04-a5c7-34cf64b7f320|ac47069c-b3a2-4fe9-9a88-ca5e7e1827fe",
-          ""
-        ],
-        [
-          "courtyards_overlap|67925400|40885000|172b54ee-856e-47ec-8589-8a8ef0bd7ff0|dc14b9b5-6d62-4bdf-baca-be73060eaa78",
-          ""
-        ],
-        [
-          "courtyards_overlap|69725400|52865000|49e12272-bfa9-4530-9ce0-28827ec4c933|c92e7ab2-9ad6-40a8-aae3-51f841f0d192",
-          ""
-        ],
-        [
-          "courtyards_overlap|69735400|52865000|49e12272-bfa9-4530-9ce0-28827ec4c933|60f24e15-373c-43fd-ba86-d89aea9c8d0c",
-          ""
-        ],
-        [
-          "courtyards_overlap|69845000|40865000|4179db8e-14dd-4806-888f-21f8857f5334|7a19681f-7e49-421e-a1d4-3fa691cde584",
-          ""
-        ],
-        [
-          "courtyards_overlap|70335000|64555000|082a8437-69e2-41eb-8182-a933fa37b2bc|97ef21a2-5d36-42a3-a545-b5705e92a701",
-          ""
-        ],
-        [
-          "courtyards_overlap|70635400|52865000|60f24e15-373c-43fd-ba86-d89aea9c8d0c|c92e7ab2-9ad6-40a8-aae3-51f841f0d192",
-          ""
-        ],
-        [
-          "courtyards_overlap|70755000|40865000|20b80534-a3ad-497b-8d89-4a6154477229|4179db8e-14dd-4806-888f-21f8857f5334",
-          ""
-        ],
-        [
-          "courtyards_overlap|75155000|34355000|0b5a8850-ee19-4244-8b0c-ca78c441d239|7d151474-e975-41f4-892c-a48d714d612a",
-          ""
-        ],
-        [
-          "unconnected_items|65500000|31700000|6a5d3d10-b96a-48ee-bfb9-a784af740342|f6fa3c04-9c32-4a0e-abfd-4eb4075ef010",
-          ""
-        ],
-        [
-          "unconnected_items|67500000|33825000|0406eb3a-d40b-401f-8f56-dc8c2c26f18f|5a8bea67-12e3-4c94-850b-daf979008f47",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -191,7 +126,7 @@
         "max_error": 0.005,
         "min_clearance": 0.09,
         "min_connection": 0.09,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.2,
@@ -204,11 +139,7 @@
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.09,
         "min_via_annular_width": 0.05,
-<<<<<<< Updated upstream
-        "min_via_diameter": 0.3,
-=======
         "min_via_diameter": 0.35,
->>>>>>> Stashed changes
         "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },

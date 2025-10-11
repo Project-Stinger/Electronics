@@ -494,222 +494,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "components:esc_pads"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "components:esc_pads"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "esc_pads_0_1"
-				(rectangle
-					(start 0 5.08)
-					(end 15.24 -15.24)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "esc_pads_1_1"
-				(text "esc"
-					(at 13.208 -4.826 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 3.81 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 1.27 0)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -1.27 0)
-					(length 2.54)
-					(name "M4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -3.81 0)
-					(length 2.54)
-					(name "M3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -6.35 0)
-					(length 2.54)
-					(name "M2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -8.89 0)
-					(length 2.54)
-					(name "M1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -11.43 0)
-					(length 2.54)
-					(name "TELEM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -13.97 0)
-					(length 2.54)
-					(name "CUR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -817,11 +601,7 @@
 		(uuid "8b09c77b-a404-4b97-91b5-77d914274251")
 	)
 	(no_connect
-<<<<<<< Updated upstream
-		(at 93.98 54.61)
-=======
 		(at 93.98 71.12)
->>>>>>> Stashed changes
 		(uuid "cd615159-a4e1-4253-bd0e-6f357274a2b6")
 	)
 	(no_connect
@@ -832,36 +612,6 @@
 		(at 95.25 29.21)
 		(uuid "e7f7ceb2-4d76-4854-bc74-96812c534ea4")
 	)
-<<<<<<< Updated upstream
-	(bus_entry
-		(at 92.71 39.37)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f45215f-0d63-486f-bb78-6a31d4ec252a")
-	)
-	(bus_entry
-		(at 92.71 41.91)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b851cd5-31a9-435f-9d5b-40dac960d93b")
-	)
-	(bus_entry
-		(at 92.71 36.83)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c9dc4c8-cb75-4228-8e6d-e5191d4bd91c")
-	)
-=======
->>>>>>> Stashed changes
 	(bus_entry
 		(at 92.71 39.37)
 		(size 2.54 -2.54)
@@ -926,11 +676,7 @@
 		(uuid "f2ac0580-782d-4ffc-a69b-7771ea4687dd")
 	)
 	(bus_entry
-<<<<<<< Updated upstream
-		(at 91.44 59.69)
-=======
 		(at 91.44 76.2)
->>>>>>> Stashed changes
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -968,59 +714,6 @@
 		)
 		(uuid "1360e3fe-e607-4d58-81b4-7d222763bde9")
 	)
-<<<<<<< Updated upstream
-	(bus
-		(pts
-			(xy 67.31 45.72) (xy 92.71 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a4f9303-3d65-4f93-875d-6617e25f2364")
-	)
-	(wire
-		(pts
-			(xy 95.25 29.21) (xy 116.84 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e63a928-d196-475c-955f-22eac8c57bf0")
-	)
-	(wire
-		(pts
-			(xy 95.25 34.29) (xy 116.84 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260add72-06fd-4205-a2d7-edabac4650bb")
-	)
-	(wire
-		(pts
-			(xy 95.25 36.83) (xy 116.84 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26f50558-4da5-49dd-a51b-9d133e549dac")
-	)
-	(wire
-		(pts
-			(xy 90.17 48.26) (xy 95.25 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28f2eff0-e926-43dd-81c7-8d693fd929ad")
-	)
-=======
->>>>>>> Stashed changes
 	(bus
 		(pts
 			(xy 67.31 45.72) (xy 92.71 45.72)
@@ -1131,29 +824,6 @@
 		)
 		(uuid "58c6e8b2-24a1-4e86-9162-b5c68afd3593")
 	)
-<<<<<<< Updated upstream
-	(bus
-		(pts
-			(xy 92.71 41.91) (xy 92.71 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a656784-5b51-466a-9589-8a664a3de6e1")
-	)
-	(wire
-		(pts
-			(xy 95.25 39.37) (xy 116.84 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ac46295-a3d6-4c4d-a378-72c8f06cda3f")
-	)
-=======
->>>>>>> Stashed changes
 	(bus
 		(pts
 			(xy 92.71 41.91) (xy 92.71 45.72)
@@ -1316,11 +986,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 93.98 69.85) (xy 115.57 69.85)
-=======
 			(xy 93.98 86.36) (xy 115.57 86.36)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -1532,75 +1198,6 @@
 		)
 		(uuid "6b81f655-d9aa-4be9-9347-13859805dec7")
 	)
-<<<<<<< Updated upstream
-	(symbol
-		(lib_id "power:GND")
-		(at 88.9 26.67 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fe22263-4e45-4c10-bf4c-c917bc74e38b")
-		(property "Reference" "#PWR0103"
-			(at 88.9 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "51191051-3ef1-4595-9ab0-690d9d770950")
-		)
-		(instances
-			(project "Stinger V2.0"
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5b467d98-b6a7-442a-b2d6-17e5a6623bf0"
-					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-=======
->>>>>>> Stashed changes
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 26.67 0)
@@ -1799,36 +1396,6 @@
 				(hide yes)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Description" "Generic connectable mounting pin connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 120.65 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C7465628"
-			(at 120.65 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "6ce3fbcf-01f7-4a96-9b4e-0d04372d2913")
-		)
-		(pin "2"
-			(uuid "3323ec07-0832-48d2-8b87-8af09bf0c4d6")
-		)
-		(pin "1"
-			(uuid "507b9ea1-1dd3-45ad-8052-7396d1aeb827")
-		)
-=======
->>>>>>> Stashed changes
 		(pin "4"
 			(uuid "a312d8be-ad34-4afd-942b-8269d32110af")
 		)
@@ -1871,97 +1438,6 @@
 	(symbol
 		(lib_id "components:esc_pads")
 		(at 119.38 30.48 0)
-<<<<<<< Updated upstream
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79ab050f-bc02-4378-82e5-96cdcef57e9f")
-		(property "Reference" "U8"
-			(at 135.89 34.9249 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 135.89 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "components:esc_pads"
-			(at 119.38 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "7"
-			(uuid "e01a45c0-03a0-4039-864f-bf74394aebf1")
-		)
-		(pin "3"
-			(uuid "c0476980-24a0-4fdd-b0be-8662c95b1dce")
-		)
-		(pin "4"
-			(uuid "04e3ca61-112f-452c-9270-81cd80a96ebc")
-		)
-		(pin "8"
-			(uuid "e2f3578e-85c8-4d21-8322-d651ed00bdb6")
-		)
-		(pin "5"
-			(uuid "98ec3056-5478-489d-b2e2-21de22da1ea3")
-		)
-		(pin "2"
-			(uuid "8c00782f-2e97-4629-b4b3-8b60a379d997")
-		)
-		(pin "1"
-			(uuid "858a7356-1962-4af3-92a6-9b802fdb11fa")
-		)
-		(pin "6"
-			(uuid "aaa4abd5-d199-4b55-9d48-d9eb48a70c3b")
-		)
-		(instances
-			(project ""
-				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/5b467d98-b6a7-442a-b2d6-17e5a6623bf0"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 120.65 74.93 0)
-=======
->>>>>>> Stashed changes
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)

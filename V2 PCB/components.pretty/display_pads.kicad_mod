@@ -67,27 +67,6 @@
 		(layer "Eco1.User")
 		(uuid "e11e0557-e05d-4a56-8818-daa11a088ada")
 	)
-<<<<<<< Updated upstream
-	(pad "1" thru_hole oval
-		(at 12.5 -8.9)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "54916fec-ff02-45ff-80a9-83ca2e93c533")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "1" thru_hole circle
 		(at 12.5 -8.9)
 		(size 2 2)
@@ -106,380 +85,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "2" thru_hole oval
-		(at 12.5 -6.36)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "91e307e9-6ec5-4959-aaf8-cc40ac359fc7")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "2" thru_hole circle
 		(at 12.5 -6.36)
 		(size 2 2)
@@ -498,380 +309,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "3" thru_hole oval
-		(at 12.5 -3.82)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "26968094-a693-44aa-ac10-d828fa32418a")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "3" thru_hole circle
 		(at 12.5 -3.82)
 		(size 2 2)
@@ -890,380 +533,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "4" thru_hole oval
-		(at 12.5 -1.28)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "118f9607-f9f9-40ac-9c47-0b837f0d6cc8")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "4" thru_hole circle
 		(at 12.5 -1.28)
 		(size 2 2)
@@ -1282,380 +757,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "5" thru_hole oval
-		(at 12.5 1.26)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "c101b26e-d62d-426d-800c-36e349414903")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "5" thru_hole circle
 		(at 12.5 1.26)
 		(size 2 2)
@@ -1674,380 +981,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "6" thru_hole oval
-		(at 12.5 3.8)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "5a4f9114-428c-4eb4-9e44-4bbc7950f909")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "6" thru_hole circle
 		(at 12.5 3.8)
 		(size 2 2)
@@ -2066,380 +1205,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "7" thru_hole oval
-		(at 12.5 6.34)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "85db24b3-233e-4b67-bed0-74f6c8321251")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "7" thru_hole circle
 		(at 12.5 6.34)
 		(size 2 2)
@@ -2458,380 +1429,212 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)
 	)
-<<<<<<< Updated upstream
-	(pad "8" thru_hole oval
-		(at 12.5 8.88)
-		(size 3 1.8)
-		(drill 1.02)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(thermal_bridge_angle 45)
-		(uuid "6be6675b-ea49-4d69-930e-0a4db13995fd")
-		(padstack
-			(mode custom)
-			(layer "In1.Cu"
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-				(zone_connect -1)
-			)
-			(layer "In2.Cu"
-				(shape oval)
-				(size 3 1.8)
-=======
 	(pad "8" thru_hole circle
 		(at 12.5 8.88)
 		(size 2 2)
@@ -2850,355 +1653,208 @@
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In3.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In4.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In5.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In6.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In7.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In8.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In9.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In10.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In11.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In12.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In13.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In14.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In15.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In16.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In17.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In18.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In19.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In20.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In21.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In22.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In23.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In24.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In25.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In26.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In27.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In28.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In29.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "In30.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 3 1.8)
-=======
 				(shape roundrect)
 				(size 2.54 1.27)
 				(roundrect_rratio 0.15)
->>>>>>> Stashed changes
 				(thermal_bridge_angle 45)
 				(zone_connect -1)
 			)
 			(layer "B.Cu"
-<<<<<<< Updated upstream
-				(shape oval)
-				(size 1.17 1.17)
-				(thermal_bridge_angle 45)
-=======
 				(shape circle)
 				(size 1.2 1.2)
->>>>>>> Stashed changes
 				(zone_connect -1)
 			)
 		)

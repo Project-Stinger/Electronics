@@ -652,7 +652,11 @@
 		(uuid "2187abad-59ae-445b-9f7b-1e74bc8c3c86")
 	)
 	(label "LEDA"
+<<<<<<< Updated upstream
 		(at 119.38 36.83 0)
+=======
+		(at 113.03 48.26 0)
+>>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -818,8 +822,12 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+<<<<<<< Updated upstream
 		(fields_autoplaced yes)
 		(uuid "ad6949c0-804e-4158-9371-5931eefda6d8")
+=======
+		(uuid "5764c5ca-6e66-4667-a61d-b26d700e1280")
+>>>>>>> Stashed changes
 		(property "Reference" "#PWR054"
 			(at 113.03 50.8 0)
 			(effects
@@ -829,12 +837,18 @@
 				(hide yes)
 			)
 		)
+<<<<<<< Updated upstream
 		(property "Value" "+3V3"
 			(at 113.03 41.91 0)
+=======
+		(property "Value" "+3V3_switched"
+			(at 105.918 41.91 0)
+>>>>>>> Stashed changes
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -865,12 +879,104 @@
 			)
 		)
 		(pin "1"
+<<<<<<< Updated upstream
 			(uuid "fd02a445-a7f8-4d1c-8df4-cf9a9fcc4bf8")
+=======
+			(uuid "356f5c43-1a26-43c9-bd51-761ad97c2346")
+		)
+		(instances
+			(project "Stinger V2.0"
+				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/1b61f2ef-aaf0-4f94-988f-1533b26ac68c"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "components:display_pads")
+		(at 121.92 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe50b67c-9396-4fb2-904c-8253ad973a88")
+		(property "Reference" "U10"
+			(at 142.24 57.7849 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 142.24 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "components:display_pads"
+			(at 121.92 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2511680c-3309-46e5-a329-a7862e35dee5")
+		)
+		(pin "8"
+			(uuid "3d8a26e4-3613-481b-8022-02f686ea2cc6")
+		)
+		(pin "5"
+			(uuid "10108973-7641-48b9-a856-7ca389dde2f6")
+		)
+		(pin "6"
+			(uuid "6e50a572-5bab-43c1-bbca-bbc9a6b097d8")
+		)
+		(pin "2"
+			(uuid "72300967-37e6-4783-8911-97a25ec8f552")
+		)
+		(pin "3"
+			(uuid "20462682-5df5-4715-b929-d5dfa7830084")
+		)
+		(pin "4"
+			(uuid "5c326785-2d3a-4b2e-810a-b5518ef94e31")
+		)
+		(pin "7"
+			(uuid "601d9b70-2fe8-4343-99e2-5ca78c18e01a")
+>>>>>>> Stashed changes
 		)
 		(instances
 			(project ""
 				(path "/33b95a2b-ca29-460b-a614-2f8c95471ec2/1b61f2ef-aaf0-4f94-988f-1533b26ac68c"
-					(reference "#PWR054")
+					(reference "U10")
 					(unit 1)
 				)
 			)
